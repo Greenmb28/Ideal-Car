@@ -1,0 +1,79 @@
+header{
+    position: absolute;
+     left:40%;
+     
+}
+h1 {
+  height: 80px;
+  margin: 0;
+  padding: 0;
+ 
+}
+h1 img {
+  width: 80px;
+  height: 80px;
+  vertical-align: middle;
+}
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  font-size: 100%;
+}
+input,
+select,
+textarea,
+button,
+label {
+  box-sizing: border-box;
+}
+
+body
+{background-color: bisque;
+    
+}
+
+label {
+  display: inline-block;
+  width: 10em;
+
+}
+[required] {
+  border: 2px solid orchid;
+}
+
+fieldset {
+  position: relative;
+  width: 335px;
+}
+.manufacturer
+{
+    position: absolute;
+  top: 10%;
+  left: 825px;
+  width: 200px
+}
+.features{
+  position: absolute;
+  top: 45%;
+  left: 750px;
+  width: 200px;
+}
+
+.Features label{
+  display: block;
+}
+input[type="submit"]
+{
+    position: absolute;
+    top:123%;
+    left:45%;
+}
+.color
+{
+     position: absolute;
+  top: 35%;
+  left: 750px;
+  width: 200px
+}

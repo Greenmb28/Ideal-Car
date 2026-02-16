@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+   <header>
+    <h1>
+      <img src="nissanlogo.png"/>R34 Nissan GTR</h1>
+    
+   </header>
+   <article>
+    <form 
+    id="IdealCar"
+     action="" 
+     method="get"
+     onSubmit="return intercepter()"
+     >
+      <div class="manufacturer">
+        <label for="Manufacturer">Manufacturer</label>
+      <select
+      id="Manufacturer"
+      name="Manufacturer"
+      size="8"
+       required
+      style="width: 200px;"
+      multiple
+      >
+    <optgroup label="Luxery">
+      <option value="Lexus">Lexus</option>
+      <option value="Mercedes">Mercedes</option>
+      <option value="Audi">Audi</option>
+      <option value="Range Rover">Range Rover</option>
+   </optgroup>
+   <optgroup label="Basic">
+      <option value="Toyota">Toyota</option>
+      <option value="Nissan">Nissan</option>
+      <option value="Honda">Honda</option>
+      <option value="Subaru">Subaru</option>
+   </optgroup>
+     </select>
+     </div>
+     <div class="color">
+      <fieldset>
+
+        <legend>Colorize Ideal Car</legend>
+
+        <label for="boxColor"
+
+          >Pick A Color
+
+          <input type="color" id="boxColor" name="boxColor" />
+
+        </label>
+
+      </fieldset>
+      </div>
+      <div class="features">
+      <fieldset>
+        <legend>Features</legend>
+      <br />
+            <input
+              type="checkbox"
+              id="4WD"
+              name="driveoption"
+              value="4WD"
+            /><label for="4WD">4WD</label>
+            <br/>
+
+            <br/>
+            <input
+            type="checkbox"
+            id="FWD"
+            name="driveoption"
+            value="FWD"
+            /><label for="FWD">FWD</label>
+            <br/>
+
+             <br/>
+            <input
+            type="checkbox"
+            id="RWD"
+            name="driveoption"
+            value="RWD"
+            /><label for="RWD">RWD</label>
+            <br/>
+
+             <br/>
+            <input
+            type="checkbox"
+            id="AWD"
+            name="driveoption"
+            value="AWD"
+            /><label for="AWD">AWD</label>
+            <br/>
+
+            <br />
+          
+          <label for="License">
+            Please Enter Your License</label
+          >
+          <textarea
+            id="License"
+            name="License"
+             required
+            placeholder="comments"
+          >
+          </textarea>
+
+          <br />
+          <br />
+           
+          <label for="comments">
+            Additional Comments</label
+          >
+          <textarea
+            id="comments"
+            name="comments"
+            placeholder="comments"
+          >
+          </textarea>
+
+          <br/>
+          <br/>
+            <input
+            type="checkbox"
+            id="Review Camera"
+            name="drivefeatures"
+            value="Review Camera"
+            /><label for="Review Camera">Review Camera</label>
+            <br/>
+
+            <br/>
+            <input
+            type="checkbox"
+            id="Heated Seats"
+            name="drivefeatures"
+            value="Heated Seats"
+            /><label for="Heated Seats">Heated Seats</label>
+            <br/>
+
+            <br/>
+            <input
+            type="checkbox"
+            id="AppleCarPlay"
+            name="drivefeatures"
+            value="AppleCarPlay"
+            /><label for="AppleCarPlay">Apple Car Play</label>
+            <br/>
+
+            <br/>
+            <input
+            type="checkbox"
+            id="BlindSpotSensors"
+            name="drivefeatures"
+            value="BlindSpotSensors"
+            /><label for="BlindSpotSensors">Blind Spot Sensors</label>
+            <br/>
+
+            <br/>
+            <input
+            type="checkbox"
+            id="KeylessEntry"
+            name="drivefeatures"
+            value="KeylessEntry"
+            /><label for="KeylessEntry">Keyless Entry</label>
+            <br/>
+
+            <br/>
+            <input
+            type="checkbox"
+            id="RemoteStart"
+            name="drivefeatures"
+            value="RemoteStart"
+            /><label for="RemoteStart">Remote Start</label>
+            <br/>
+
+             <br/>
+          
+          <label for="Features">
+            Additional Feautres</label>
+          <textarea
+
+            id="Features"
+            name="Features"
+            placeholder="comments"
+          >
+          </textarea>
+
+          <br/>
+          </div>
+      </fieldset>
+      <input type="submit" id="process" value="Finalize Ideal Car" />
+    </form>
+  </article>
+  </body>
+</html>
